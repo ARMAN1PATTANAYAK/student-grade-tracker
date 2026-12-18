@@ -1,0 +1,50 @@
+[
+  {
+    "roll_no": "CS2501",
+    "name": "Aarav Sharma",
+    "branch": "CSE",
+    "semester": 1,
+    "subjects": [
+      { "name": "Engineering Mathematics", "marks": 88.0, "credits": 4 },
+      { "name": "Programming in C", "marks": 93.0, "credits": 4 },
+      { "name": "Digital Electronics", "marks": 79.0, "credits": 3 },
+      { "name": "Physics", "marks": 82.0, "credits": 3 }
+    ]
+  },
+  {
+    "roll_no": "CS2502",
+    "name": "Diya Patel",
+    "branch": "CSE",
+    "semester": 1,
+    "subjects": [
+      { "name": "Engineering Mathematics", "marks": 95.0, "credits": 4 },
+      { "name": "Programming in C", "marks": 91.0, "credits": 4 },
+      { "name": "Digital Electronics", "marks": 86.0, "credits": 3 },
+      { "name": "Physics", "marks": 89.0, "credits": 3 }
+    ]
+  },
+  {
+    "roll_no": "EC2501",
+    "name": "Rohan Verma",
+    "branch": "ECE",
+    "semester": 1,
+    "subjects": [
+      { "name": "Engineering Mathematics", "marks": 64.0, "credits": 4 },
+      { "name": "Programming in C", "marks": 72.0, "credits": 4 },
+      { "name": "Basic Electrical Engg", "marks": 76.0, "credits": 3 },
+      { "name": "Physics", "marks": 68.0, "credits": 3 }
+    ]
+  },
+  {
+    "roll_no": "IT2501",
+    "name": "Meera Nair",
+    "branch": "IT",
+    "semester": 1,
+    "subjects": [
+      { "name": "Engineering Mathematics", "marks": 78.0, "credits": 4 },
+      { "name": "Programming in C", "marks": 85.0, "credits": 4 },
+      { "name": "Communication Skills", "marks": 90.0, "credits": 2 },
+      { "name": "Physics", "marks": 36.0, "credits": 3 }
+    ]
+  }
+]
